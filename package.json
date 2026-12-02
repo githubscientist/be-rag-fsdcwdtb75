@@ -1,0 +1,28 @@
+{
+  "name": "be-rag-fsdcwdtb75",
+  "version": "1.0.0",
+  "description": "Retrieval Augmented Generation (RAG) system, which combines information retrieval with natural language generation to provide more accurate and contextually relevant responses.",
+  "homepage": "https://github.com/githubscientist/be-rag-fsdcwdtb75#readme",
+  "bugs": {
+    "url": "https://github.com/githubscientist/be-rag-fsdcwdtb75/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/githubscientist/be-rag-fsdcwdtb75.git"
+  },
+  "license": "ISC",
+  "author": "Sathish Gnanaprakasam",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
