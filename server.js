@@ -1,8 +1,9 @@
 // import the express app
 const app = require('./app');
+const { PORT, HOSTNAME } = require('./utils/config');
 
 // start the server
 app
-    .listen(3001, '127.0.0.1', () => {
-        console.log('Server is running on http://127.0.0.1:3001');
+    .listen(PORT, HOSTNAME, () => {
+        console.log(`Server is running on http://${HOSTNAME}:${PORT}`);
     })
